@@ -1,5 +1,7 @@
 # Loan Default Risk Model
 
+**Live dashboard:** [Loan Default Risk Dashboard](https://public.tableau.com/views/LoanDefaultRisk_17973777576140/Dashboard1)
+
 Predicting which loan applicants are likely to default, using the Home Credit Default Risk dataset from Kaggle. This is the kind of problem banks and lenders face when deciding who to approve and how to price risk.
 
 **Note:** The data comes from Home Credit, a consumer lender. It is not data from any specific US bank, and findings should not be assumed to apply to one.
